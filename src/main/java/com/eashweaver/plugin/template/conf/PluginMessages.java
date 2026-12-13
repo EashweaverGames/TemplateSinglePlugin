@@ -1,4 +1,4 @@
-package com.artformgames.plugin.template.conf;
+package com.eashweaver.plugin.template.conf;
 
 import cc.carm.lib.configuration.core.ConfigurationRoot;
 
